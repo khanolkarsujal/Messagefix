@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+     <title>Messagefix</title>
+     <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+
+    <nav> 
+        <p id="logo">Messagefix</p>
+    </nav>
+
+    <div class="hero-section">
+
+        <div class="user-message">
+        <h1>Say it right. Send it confidently.</h1>
+        <p>ReplyFix is an AI-powered writing assistant that fixes grammar and improves sentence structure while keeping your original meaning and tone.</p>
+
+
+        <textarea type="text" placeholder="write your message here" rows="6" maxlength="1000"></textarea>
+
+        <button id="fix-btn" disabled>Fix My Message</button>
+
+        </div>
+
+        <div class="correct-message" hidden>
+
+            <h3>correct message</h3>
+
+
+
+            <p id="correct-text">Waiting for message to fix...</p>
+
+            <button id="copy-btn" disabled>Copy button</button>
+
+        </div>
+
+        <div class="loading" hidden>
+
+            <p>fixing your message...</p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

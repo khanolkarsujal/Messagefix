@@ -1,0 +1,12 @@
+
+# TODO: Add FastAPI dependency
+fastapi
+
+# TODO: Add Uvicorn server
+uvicorn
+
+# TODO: Add official Google Gen AI SDK
+google-genai
+
+# TODO: Add environment variable management
+python-dotenv

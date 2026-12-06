@@ -1,0 +1,16 @@
+
+# TODO: Ignore environment variables and secrets
+.env
+backend/.env
+
+# TODO: Ignore Python cache files
+__pycache__/
+*.pyc
+
+# TODO: Ignore virtual environments
+venv/
+.venv/
+
+# TODO: Ignore unnecessary system files
+.DS_Store
+Thumbs.db

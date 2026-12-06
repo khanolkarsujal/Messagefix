@@ -1,0 +1,222 @@
+
+/* ==================================
+   TODO: GLOBAL STYLES
+================================== */
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+:root {
+
+    --primary-color :#6C4CF1;
+    --Secondary-color:#25233A;
+    --blackground:#F8F7FC;
+    --success-color:#16A36A;
+    --error-color:#DC4444;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "google sans" , 'Times New Roman', Times, serif;
+    background-color: var(--blackground);
+    color: var(--Secondary-color);
+}
+
+/* ==================================
+   TODO: logo
+================================== */
+
+
+#logo {
+    font-weight: 600;
+    font-family: sans-serif;
+    font-size: 24px;
+    padding: 20px 10px;
+
+}
+
+
+
+
+/* ==================================
+   TODO: HERO SECTION
+================================== */
+
+
+/* TODO: Style main headline */
+/* TODO: Style product description */
+
+.hero-section {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+
+
+    
+}
+
+.user-message {
+    display: flex;
+    flex-direction: column;
+    max-width: 550px;
+    padding: 20px 10px;
+    
+}
+
+.user-message h1{
+
+    font-size: 32px;
+    padding: 20px 0px;
+    color: var(--Secondary-color);
+
+}
+
+.user-message p{
+
+    font-size: 16px;
+    padding: 20px 0px;
+    color: var(--Secondary-color);
+    
+
+}
+
+
+
+
+
+
+/* ==================================
+   TODO: MESSAGE INPUT
+================================== */
+
+/* TODO: Style main application container */
+/* TODO: Style textarea */
+/* TODO: Add focus and hover states */
+/* TODO: Style character counter */
+
+textarea {
+    width: 100%;
+    height: 320px;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+textarea:hover {
+    cursor: pointer;
+
+}
+
+textarea:focus {
+    border-color: var(--primary-color);
+    background-color: lightyellow;
+    
+
+}
+
+
+
+/* ==================================
+   TODO: FIX BUTTON
+================================== */
+
+/* TODO: Style Fix My Message button */
+/* TODO: Add hover effect */
+/* TODO: Add disabled state */
+
+#fix-btn {
+
+    align-self: flex-start;
+    padding: 12px 24px;
+    border-radius: 6px;
+    border: none;
+    background-color: var(--primary-color);
+    color: var(--blackground);
+    margin-top: 10px;
+}
+
+#fix-btn:hover {
+
+    cursor: pointer;
+    transform: translateY(-2px);
+}
+
+#fix-btn:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* ==================================
+   TODO: CORRECTED OUTPUT
+================================== */
+
+/* TODO: Style output container */
+/* TODO: Style corrected message */
+/* TODO: Style Copy button */
+/* TODO: Add Copy button hover effect */
+
+
+.correct-message {
+
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 550px;
+    padding: 20px 10px;
+
+}
+
+.correct-message p {
+    margin-top: 8px;
+}
+
+#copy-btn {
+    align-self: flex-start;
+    padding: 12px 24px;
+    border-radius: 6px;
+    border: none;
+    background-color: var(--primary-color);
+    color: var(--blackground);
+    margin-top: 10px;
+}
+
+#copy-btn:hover {
+
+    cursor: pointer;
+    transform: translateY(-2px);
+}
+
+#copy-btn:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+
+
+/* ==================================
+   TODO: LOADING AND ERRORS
+================================== */
+
+/* TODO: Create loading indicator animation */
+/* TODO: Style error messages */
+/* TODO: Style success feedback */
+
+
+/* ==================================
+   TODO: RESPONSIVE DESIGN
+================================== */
+
+/* TODO: Add tablet responsive styles */
+/* TODO: Add mobile responsive styles */
+/* TODO: Ensure buttons and textarea work on small screens */
