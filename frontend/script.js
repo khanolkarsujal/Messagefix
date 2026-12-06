@@ -11,6 +11,12 @@
 // TODO: Get loading indicator
 // TODO: Get error message container
 
+const messageinputbox = document.querySelector("#user-message")
+const fixbtn = document.querySelector("#fix-btn")
+const correctmessagebox = document.querySelector(".correct-message")
+const copybtn = document.querySelector("#copy-btn")
+const correcttext = document.querySelector("#correct-text")
+const textarea = document.querySelector("#text")
 
 /* ==================================
    TODO: CHARACTER COUNTER
@@ -19,6 +25,30 @@
 // TODO: Listen for textarea input
 // TODO: Update character count whenever user types
 
+textarea.addEventListener("input" ,()=>{
+   fixbtn.disabled = textarea.value.trim() === "";
+})
+
+function showResponse(text){
+   correcttext.textContent = text ;
+   copybtn.disabled = false;
+}
+
+copybtn.addEventListener("click" , async ()=>{
+   await navigator.clipboard.writeText(correcttext.textContent);
+
+   copybtn.textContent = "Copied";
+});
+
+fixbtn.addEventListener("click", async () => {
+  const res = await fetch("http://localhost:8000/fix", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ message: textarea.value.trim() }),
+  });
+  const data = await res.json();
+  showResponse(data.fixed);
+});
 
 /* ==================================
    TODO: MESSAGE VALIDATION

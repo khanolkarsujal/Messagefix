@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # ReplyFix
 
@@ -34,3 +35,7 @@
 
 ## Future Scope
 <!-- TODO: Keep future ideas separate from the MVP -->
+=======
+# Messagefix
+AI-powered writing assistant that fixes grammar and improves sentence structure while keeping your original meaning and tone.
+>>>>>>> a5fac02e8749d4252a809c0ab048a5c26bda64f3
