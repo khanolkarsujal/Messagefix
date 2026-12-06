@@ -1,41 +1,79 @@
-<<<<<<< HEAD
+# Messagefix
 
-# ReplyFix
-
-<!-- TODO: Add project description -->
+An AI-powered writing tool that fixes the spelling and grammar of your message while keeping your original words, meaning, and tone. It runs fully on your own computer with a local AI model, so no API key is needed and your messages never leave your machine.
 
 ## Problem
-<!-- TODO: Explain the grammar and writing problem -->
+
+Messages written quickly are full of typos, missing words, and broken grammar. Pasting them into a general chatbot often makes things worse: the AI replies to the message instead of fixing it, or rewrites it into something that no longer sounds like you.
 
 ## Solution
-<!-- TODO: Explain how ReplyFix solves it -->
+
+Messagefix sends your message to a local AI model with strict editing rules. The model acts as an editor, not a chatbot. It fixes spelling and grammar, fills missing words, and returns only the corrected message in your own words.
 
 ## Features
-<!-- TODO: Document the single core feature -->
+
+- Type or paste a message and click **Fix my message**
+- The Fix button stays disabled until there is text
+- The corrected message appears in an output box
+- One-click **Copy** button with a "Copied!" confirmation
+- Runs 100% locally with Ollama
 
 ## Tech Stack
-<!-- TODO: List HTML, CSS, JavaScript, Python, FastAPI and Gemini -->
+
+- **Frontend:** HTML, CSS, JavaScript
+- **Backend:** Python, FastAPI
+- **AI:** Ollama with the `qwen3:8b` model
 
 ## Project Structure
-<!-- TODO: Explain the folder and file structure -->
+
+```
+messagefix ai/
+├── index.html     # Page layout
+├── style.css      # Styling
+├── script.js      # Button logic and API call
+├── main.py        # FastAPI server and AI prompt
+└── README.md
+```
 
 ## Installation
-<!-- TODO: Explain Python environment setup -->
-<!-- TODO: Explain dependency installation -->
+
+1. Install [Ollama](https://ollama.com) and download the model:
+
+   ```
+   ollama pull qwen3:8b
+   ```
+
+2. Install the Python packages:
+
+   ```
+   pip install fastapi uvicorn ollama
+   ```
 
 ## Configuration
-<!-- TODO: Explain how to configure Gemini API key -->
+
+No API key is needed. To use a different model, change `model="qwen3:8b"` in `main.py` to any model from `ollama list`.
 
 ## Running the Application
-<!-- TODO: Explain how to start FastAPI -->
-<!-- TODO: Explain how to open the frontend -->
+
+1. Make sure Ollama is running.
+2. Start the server from the project folder:
+
+   ```
+   uvicorn main:app --reload
+   ```
+
+3. Open `index.html` in your browser.
+4. Type a message and click **Fix my message**.
+
+To test the API alone, open `http://localhost:8000/docs`.
 
 ## Screenshots
-<!-- TODO: Add application screenshots -->
+
+<!-- Add a screenshot of the app here -->
 
 ## Future Scope
-<!-- TODO: Keep future ideas separate from the MVP -->
-=======
-# Messagefix
-AI-powered writing assistant that fixes grammar and improves sentence structure while keeping your original meaning and tone.
->>>>>>> a5fac02e8749d4252a809c0ab048a5c26bda64f3
+
+- A second "better message" mode that rewrites the whole message more clearly
+- Character counter and a maximum message length
+- Loading indicator and friendlier error messages
+- Choose the AI model from the page
